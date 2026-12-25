@@ -2,7 +2,7 @@
 
 # Weize Yuan
 
-**Systems Integration · Embedded & IoT · Linux Infrastructure**
+**Systems Integration · AIoT & Embedded Systems · Hybrid Infrastructure**
 
 [![Location](https://img.shields.io/badge/Location-Prague%2C_CZ-0969da?style=flat-square&logo=googlemaps&logoColor=white)](https://www.google.com/maps/place/Prague)
 [![Education](https://img.shields.io/badge/Alumnus-%C4%8CVUT_FEL-005b94?style=flat-square)](https://fel.cvut.cz)
@@ -11,16 +11,16 @@
 [![Technical Blog](https://img.shields.io/badge/Blog-yuanweize.github.io-F59E0B?style=flat-square&logo=blogger&logoColor=white)](https://yuanweize.github.io/)
 [![Email](https://img.shields.io/badge/Email-info%40eurun.eu.org-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:info@eurun.eu.org)
 
-I build and integrate systems from sensors and industrial equipment to networks, servers and applications.
+I build connected systems across the physical and digital worlds, from industrial automation and embedded devices to edge-to-cloud infrastructure and applied AI.
 
 </div>
 
-## Engineering across the stack
+## Engineering focus
 
-- **IT/OT integration & automation** · Field commissioning, ABB robotics, Siemens PLCs, HMI and MES integration in European manufacturing.
-- **Embedded systems & IoT** · ESP32, PCB design, CAN and Modbus, MQTT with mutual TLS, edge gateways and Home Assistant. My [ČVUT bachelor thesis](https://github.com/yuanweize/SmartHome_Server#thesis) focused on servers and Unix-like systems for smart-home sensor control.
-- **Linux & hybrid infrastructure** · I run a multi-site homelab combining VMware ESXi, cloud/VPS infrastructure, Docker and secure networking, with Git-based Ansible/Terraform automation, monitoring and backups.
-- **Software & applied AI** · Backend services, local-first dashboards, diagnostics, OCR, LLM integrations and developer tools.
+- **Industrial automation & IT/OT convergence** · Field commissioning, ABB robotics, Siemens PLCs, HMI and MES integration in European manufacturing.
+- **AIoT (Artificial Intelligence of Things) & embedded systems** · Intelligent connected devices, ESP32, PCB design, CAN, Modbus, secure MQTT/mTLS, edge gateways and Home Assistant. My [ČVUT bachelor thesis](https://github.com/yuanweize/SmartHome_Server#thesis) focused on servers and Unix-like systems for smart-home sensor control.
+- **Hybrid infrastructure & Infrastructure as Code (IaC)** · Multi-site Linux/VMware ESXi infrastructure, cloud/VPS, Docker and secure networking, automated through Git, Ansible and Terraform, with monitoring and backups.
+- **Applied AI & software engineering** · AI agents, LLM integration, OCR, diagnostic systems, backend services and local-first applications.
 
 ## Selected projects
 
