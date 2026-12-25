@@ -13,8 +13,6 @@
 
 I build and integrate systems from sensors and industrial equipment to networks, servers and applications.
 
-[All repositories](https://github.com/yuanweize?tab=repositories)
-
 </div>
 
 ## Engineering across the stack
