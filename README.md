@@ -18,7 +18,7 @@ I build connected systems across the physical and digital worlds, from industria
 ## Engineering focus
 
 - **Industrial automation & IT/OT convergence** · Field commissioning, ABB robotics, Siemens PLCs, HMI and MES integration in European manufacturing.
-- **AIoT (Artificial Intelligence of Things) & embedded systems** · Intelligent connected devices, ESP32, PCB design, CAN, Modbus, secure MQTT/mTLS, edge gateways and Home Assistant. My [ČVUT bachelor thesis](https://github.com/yuanweize/SmartHome_Server#thesis) focused on servers and Unix-like systems for smart-home sensor control.
+- **AIoT (Artificial Intelligence of Things) & embedded systems** · Intelligent connected devices, ESP32, PCB design, CAN, Modbus, secure MQTT/mTLS, edge gateways and Home Assistant.
 - **Hybrid infrastructure & Infrastructure as Code (IaC)** · Multi-site Linux/VMware ESXi infrastructure, cloud/VPS, Docker and secure networking, automated through Git, Ansible and Terraform, with monitoring and backups.
 - **Applied AI & software engineering** · AI agents, LLM integration, OCR, diagnostic systems, backend services and local-first applications.
 
@@ -28,7 +28,7 @@ I build connected systems across the physical and digital worlds, from industria
 | --- | --- |
 | [Autonomous-VCI](https://github.com/yuanweize/Autonomous-VCI) | Multi-bus vehicle interface hardware, firmware and local diagnostic simulator; [engineering reference](https://github.com/yuanweize/Autonomous-VCI/tree/main/docs/reference) |
 | [NBT Health Studio](https://github.com/yuanweize/nbt-health-studio) | Native read-only vehicle diagnostics for the NBTFoundry ecosystem |
-| [SmartHome Server](https://github.com/yuanweize/SmartHome_Server) | Secure MQTT/mTLS, edge IoT and Home Assistant integration; bachelor thesis project |
+| [SmartHome Server](https://github.com/yuanweize/SmartHome_Server) | Secure MQTT/mTLS, edge IoT and Home Assistant integration |
 | [RouteLens](https://github.com/yuanweize/RouteLens) | Agentless network observability and multi-hop diagnostics |
 | [LazyMount](https://github.com/yuanweize/LazyMount-Mac) | Native macOS storage automation for SMB, APFS and Rclone |
 | [Atomic Sync](https://github.com/yuanweize/Atomic-Sync) | Directory-aware, integrity-focused transfer orchestration |
