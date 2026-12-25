@@ -58,4 +58,16 @@ Industrial automation and robotics integration across European manufacturing sit
 
 ---
 
-<sub>[Technical blog](https://yuanweize.github.io/) · [EUR-UN](https://github.com/EUR-UN) · [HKTSE s.r.o.](https://hktse.eu.org) · [Email](mailto:info@eurun.eu.org)</sub>
+## 📬 Contact & Organizations
+
+<div align="center">
+
+[![HKTSE s.r.o.](https://img.shields.io/badge/HKTSE_s.r.o.-Independent_Engineering-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://hktse.eu.org)
+&nbsp;
+[![EUR-UN](https://img.shields.io/badge/EUR--UN-Open_Source_Org-10B981?style=flat-square&logo=github&logoColor=white)](https://github.com/EUR-UN)
+&nbsp;
+[![Technical Blog](https://img.shields.io/badge/Blog-yuanweize.github.io-F59E0B?style=flat-square&logo=blogger&logoColor=white)](https://yuanweize.github.io/)
+&nbsp;
+[![Email](https://img.shields.io/badge/Email-info%40eurun.eu.org-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:info@eurun.eu.org)
+
+</div>
