@@ -2,16 +2,23 @@
 
 # Weize Yuan
 
-**Software, embedded hardware & systems engineering**
+**Systems Integration · Embedded & IoT · Linux Infrastructure**
 
 [![Location](https://img.shields.io/badge/Location-Prague%2C_CZ-0969da?style=flat-square&logo=googlemaps&logoColor=white)](https://www.google.com/maps/place/Prague)
 [![Education](https://img.shields.io/badge/Alumnus-%C4%8CVUT_FEL-005b94?style=flat-square)](https://fel.cvut.cz)
 
-I build practical diagnostic tools, connected hardware, automation software and infrastructure.
+I build and integrate systems from sensors and industrial equipment to networks, servers and applications.
 
 [All repositories](https://github.com/yuanweize?tab=repositories)
 
 </div>
+
+## Engineering across the stack
+
+- **IT/OT integration & automation** · Field commissioning, ABB robotics, Siemens PLCs, HMI and MES integration in European manufacturing.
+- **Embedded systems & IoT** · ESP32, PCB design, CAN and Modbus, MQTT with mutual TLS, edge gateways and Home Assistant. My [ČVUT bachelor thesis](https://github.com/yuanweize/SmartHome_Server#thesis) focused on servers and Unix-like systems for smart-home sensor control.
+- **Linux & hybrid infrastructure** · I run a multi-site homelab combining VMware ESXi, cloud/VPS infrastructure, Docker and secure networking, with Git-based Ansible/Terraform automation, monitoring and backups.
+- **Software & applied AI** · Backend services, local-first dashboards, diagnostics, OCR, LLM integrations and developer tools.
 
 ## Selected projects
 
@@ -19,6 +26,7 @@ I build practical diagnostic tools, connected hardware, automation software and 
 | --- | --- |
 | [Autonomous-VCI](https://github.com/yuanweize/Autonomous-VCI) | Multi-bus vehicle interface hardware, firmware and local diagnostic simulator; [engineering reference](https://github.com/yuanweize/Autonomous-VCI/tree/main/docs/reference) |
 | [NBT Health Studio](https://github.com/yuanweize/nbt-health-studio) | Native read-only vehicle diagnostics for the NBTFoundry ecosystem |
+| [SmartHome Server](https://github.com/yuanweize/SmartHome_Server) | Secure MQTT/mTLS, edge IoT and Home Assistant integration; bachelor thesis project |
 | [RouteLens](https://github.com/yuanweize/RouteLens) | Agentless network observability and multi-hop diagnostics |
 | [LazyMount](https://github.com/yuanweize/LazyMount-Mac) | Native macOS storage automation for SMB, APFS and Rclone |
 | [Atomic Sync](https://github.com/yuanweize/Atomic-Sync) | Directory-aware, integrity-focused transfer orchestration |
@@ -34,10 +42,6 @@ I build practical diagnostic tools, connected hardware, automation software and 
 - **[Gitea Mirror](https://github.com/RayLabsHQ/gitea-mirror)** · Docker configuration fix ([#305](https://github.com/RayLabsHQ/gitea-mirror/pull/305)).
 - **[NBTFoundry](https://github.com/NBTFoundry)** · Health Studio community release ([#33](https://github.com/NBTFoundry/community-apps/pull/33)).
 - **[Metrics Community](https://github.com/EUR-UN/metrics-community)** · Community maintenance and upstream integration.
-
-## Engineering background
-
-Industrial automation and robotics integration across European manufacturing sites. My work spans Go, Python, TypeScript, Linux/macOS, embedded C, ESP32, KiCad, Siemens PLC/MES and ABB robotic systems.
 
 ---
 
