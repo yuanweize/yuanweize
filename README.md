@@ -18,7 +18,7 @@ I build connected systems across the physical and digital worlds, from industria
 ## Engineering focus
 
 - **Industrial automation & IT/OT convergence** · Field commissioning, ABB robotics, Siemens PLCs, HMI and MES integration in European manufacturing.
-- **AIoT (Artificial Intelligence of Things) & embedded systems** · Intelligent connected devices, ESP32, PCB design, CAN, Modbus, secure MQTT/mTLS, edge gateways and Home Assistant.
+- **AIoT & embedded systems** · Intelligent connected devices, ESP32, PCB design, CAN, Modbus, secure MQTT/mTLS, edge gateways and Home Assistant.
 - **Hybrid infrastructure & Infrastructure as Code (IaC)** · Multi-site Linux/VMware ESXi infrastructure, cloud/VPS, Docker and secure networking, automated through Git, Ansible and Terraform, with monitoring and backups.
 - **Applied AI & software engineering** · AI agents, LLM integration, OCR, diagnostic systems, backend services and local-first applications.
 
