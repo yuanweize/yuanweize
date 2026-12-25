@@ -6,6 +6,10 @@
 
 [![Location](https://img.shields.io/badge/Location-Prague%2C_CZ-0969da?style=flat-square&logo=googlemaps&logoColor=white)](https://www.google.com/maps/place/Prague)
 [![Education](https://img.shields.io/badge/Alumnus-%C4%8CVUT_FEL-005b94?style=flat-square)](https://fel.cvut.cz)
+[![HKTSE s.r.o.](https://img.shields.io/badge/HKTSE_s.r.o.-Independent_Engineering-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://hktse.eu.org)
+[![EUR-UN](https://img.shields.io/badge/EUR--UN-Open_Source_Org-10B981?style=flat-square&logo=github&logoColor=white)](https://github.com/EUR-UN)
+[![Technical Blog](https://img.shields.io/badge/Blog-yuanweize.github.io-F59E0B?style=flat-square&logo=blogger&logoColor=white)](https://yuanweize.github.io/)
+[![Email](https://img.shields.io/badge/Email-info%40eurun.eu.org-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:info@eurun.eu.org)
 
 I build and integrate systems from sensors and industrial equipment to networks, servers and applications.
 
@@ -56,18 +60,3 @@ I build and integrate systems from sensors and industrial equipment to networks,
 </div>
 
 
----
-
-## 📬 Contact & Organizations
-
-<div align="center">
-
-[![HKTSE s.r.o.](https://img.shields.io/badge/HKTSE_s.r.o.-Independent_Engineering-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://hktse.eu.org)
-&nbsp;
-[![EUR-UN](https://img.shields.io/badge/EUR--UN-Open_Source_Org-10B981?style=flat-square&logo=github&logoColor=white)](https://github.com/EUR-UN)
-&nbsp;
-[![Technical Blog](https://img.shields.io/badge/Blog-yuanweize.github.io-F59E0B?style=flat-square&logo=blogger&logoColor=white)](https://yuanweize.github.io/)
-&nbsp;
-[![Email](https://img.shields.io/badge/Email-info%40eurun.eu.org-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:info@eurun.eu.org)
-
-</div>
